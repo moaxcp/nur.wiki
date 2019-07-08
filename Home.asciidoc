@@ -1,0 +1,32 @@
+= Package ideas!
+
+== nixpkgs
+
+* notion update
+* netbeans update
+
+== nur
+
+=== netbeans with plugins
+
+Adds plugins module for netbeans which will download and install plugins.
+
+=== groovy
+
+==== groovy-2.4.17
+
+==== groovy-2.5.7
+
+==== groovy-3.0.0-beta-1
+
+==== options for using groovy with different versions of java
+
+nixpkgs currently has jdk versions 8 and 11 of various types. It might be nice to have a package for each combination (groovy3-jdk11, groovy3-jdk8).
+
+=== visualvm with plugins
+
+Adds plugins module for visualvm which will download and install plugins.
+
+=== grails versions
+=== spring boot cli
+=== micronaut cli
