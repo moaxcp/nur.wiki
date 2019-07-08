@@ -2,14 +2,19 @@
 
 == nixpkgs
 
-* notion update
-* netbeans update
-
-== nur
-
+=== notion update
+=== netbeans update
 === netbeans with plugins
 
 Adds plugins module for netbeans which will download and install plugins.
+
+== nur
+
+=== gradle
+
+all versions of gradle for last 2 years
+
+tutorial nix-shell: specific version of gradle using a specific version of java
 
 === groovy
 
@@ -19,16 +24,27 @@ Adds plugins module for netbeans which will download and install plugins.
 
 ==== groovy-3.0.0-beta-1
 
-==== options for using groovy with different versions of java
+tutorial nix-shell: specific version of gradle using a specific version of groovy
+tutorial nix-shell: using groovy sdk with different versions of java
 
-nixpkgs currently has jdk versions 8 and 11 of various types. It might be nice to have a package for each combination (groovy3-jdk11, groovy3-jdk8).
+=== jdk
+
+nixpkgs currently has jdk versions 8 and 11 of various types/vendors. It would be nice to add jdk12, jdk13, and jdk14 and stay up to date with early access releases.
+
+=== graalVM
+
+It looks like support for graalVM has been added to unstable.
+
+tutorial nix-shell: gradle build with graalvm
+tutorial nix-shell: groovy with graalvm
+
+=== grails versions for past few years
+
+tutorial nix-shell: grails with different versions of jdk/groovy
 
 === visualvm with plugins
 
 Adds plugins module for visualvm which will download and install plugins.
 
-=== grails versions
 === spring boot cli
 === micronaut cli
-
-=== graalVM
