@@ -30,3 +30,5 @@ Adds plugins module for visualvm which will download and install plugins.
 === grails versions
 === spring boot cli
 === micronaut cli
+
+=== graalVM
