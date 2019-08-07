@@ -1,4 +1,4 @@
-= Package ideas!
+= deas!
 
 == nixpkgs
 
@@ -48,3 +48,7 @@ Adds plugins module for visualvm which will download and install plugins.
 
 === spring boot cli
 === micronaut cli
+
+= groovy
+
+module to configure grape repositories used in groovy scripts
